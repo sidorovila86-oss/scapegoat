@@ -1,0 +1,702 @@
+keys,en,ru
+Marshal,Marshal,Маршал
+Bishop,Bishop,Епископ
+Treasurer,Treasurer,Казначей
+Favourite,Favourite,Фаворит
+Mistress,Mistress,Фаворитка
+Queen,Queen,Королева
+Military,Military,Военное дело
+Stewardship,Stewardship,Хозяйство
+Diplomacy,Diplomacy,Дипломатия
+Intrigue,Intrigue,Интриги
+Learning,Learning,Учёность
+Honest: takes the blame instead of passing it on,Honest: takes the blame instead of passing it on,"Честный: берёт вину на себя, а не перекладывает"
+Greedy: part of the money sticks to their hands,Greedy: part of the money sticks to their hands,Жадный: часть денег прилипает к рукам
+Ambitious: wins the king's trust faster,Ambitious: wins the king's trust faster,Честолюбивый: быстрее завоёвывает доверие короля
+Coward: fails military decrees more often,Coward: fails military decrees more often,Трус: чаще проваливает военные указы
+The %s tells the king it was all your wisdom.,The %s tells the king it was all your wisdom.,"%s говорит королю, что всё благодаря твоей мудрости."
+The %s takes all the credit.,The %s takes all the credit.,%s забирает всю заслугу себе.
+The %s takes the blame. A little still sticks to you.,The %s takes the blame. A little still sticks to you.,%s берёт вину на себя. Немного всё равно падает на тебя.
+"The %s blames you, but the king doesn't believe it.","The %s blames you, but the king doesn't believe it.","%s винит тебя, но король не верит."
+"The %s blames you, and the king believes every word.","The %s blames you, and the king believes every word.","%s винит тебя, и король верит каждому слову."
+The %s knows you set them up.,The %s knows you set them up.,"%s понимает, что это подстава."
+It was a fair task. The %s blames only themself.,It was a fair task. The %s blames only themself.,Задание было честное. %s винит только себя.
+THE KING,THE KING,КОРОЛЬ
+YOU,YOU,ТЫ
+King's favour: %d,King's favour: %d,Милость короля: %d
+   EXECUTION RISK %d%%,   EXECUTION RISK %d%%,   РИСК КАЗНИ %d%%
+THE KING DECREES:,THE KING DECREES:,КОРОЛЬ ПОВЕЛЕВАЕТ:
+DAY %d,DAY %d,ДЕНЬ %d
+Needs: %s.   Hand it to one of your people.,Needs: %s.   Hand it to one of your people.,Нужно: %s.   Отдай указ одному из своих людей.
+Hover a portrait to see their chance. Click to hand them the decree.,Hover a portrait to see their chance. Click to hand them the decree.,"Наведи на портрет, чтобы увидеть шанс. Кликни, чтобы отдать указ."
+"a setup, and they will know it","a setup, and they will know it","подстава, и исполнитель это поймёт"
+a fair task,a fair task,честное задание
+": %d%% chance, %s",": %d%% chance, %s",": шанс %d%%, %s"
+"At the king's side, not under you. You cannot give her orders.","At the king's side, not under you. You cannot give her orders.","Рядом с королём, а не под тобой. Приказывать ей нельзя."
+Trust in you: %d,Trust in you: %d,Доверие к тебе: %d
+King's trust in them:,King's trust in them:,Доверие короля:
+the king trusts them more than you,the king trusts them more than you,"король доверяет больше, чем тебе"
+Skills: ???  (trust %d+),Skills: ???  (trust %d+),Навыки: ???  (доверие %d+)
+Character: ???  (trust %d+),Character: ???  (trust %d+),Характер: ???  (доверие %d+)
+DONE.,DONE.,ВЫПОЛНЕНО.
+FAILED.,FAILED.,ПРОВАЛ.
+The %s took it on (%d%%).,The %s took it on (%d%%).,Исполнитель: %s (шанс был %d%%).
+%s's trust in you,%s's trust in you,Доверие к тебе (%s)
+King's trust in the %s,King's trust in the %s,Доверие короля (%s)
+King's favour to you,King's favour to you,Милость короля к тебе
+The king trusts the %s more than you. Chance they take your place: %d%%.,The king trusts the %s more than you. Chance they take your place: %d%%.,"Король доверяет больше, чем тебе: %s. Шанс, что тебя сместят: %d%%."
+done,done,выполнено
+failed,failed,провал
+Day %d: ,Day %d: ,День %d: 
+Next decree,Next decree,Следующий указ
+CHRONICLE,CHRONICLE,ХРОНИКА
+Serve a new king,Serve a new king,Служить новому королю
+EXECUTED,EXECUTED,КАЗНЁН
+REPLACED,REPLACED,СМЕЩЁН
+The king needed someone to blame. It was you.,The king needed someone to blame. It was you.,Королю нужен был виноватый. Им оказался ты.
+You served %d days.,You served %d days.,Дней на службе: %d.
+The king trusted the %s more than you. They took your chair.,The king trusted the %s more than you. They took your chair.,Король доверял больше не тебе. Новый советник: %s.
+BUILDING,BUILDING,ЗДАНИЕ
+EXECUTOR,EXECUTOR,СВОЙ УКАЗ
++ target,+ target,+ цель
+A new day. The war threat grows.,A new day. The war threat grows.,Новый день. Угроза войны растёт.
+Everyone shuffles their discard pile back into the deck.,Everyone shuffles their discard pile back into the deck.,Все замешивают сброс обратно в колоду.
+Decree for the %s: %s.,Decree for the %s: %s.,Указ — %s: %s.
+Only the executor can play this.,Only the executor can play this.,Эту карту играет только исполнитель.
+This decree was already handed on.,This decree was already handed on.,Этот указ уже поручили другому.
+Not enough coins.,Not enough coins.,Не хватает денег.
+Your discard pile is empty.,Your discard pile is empty.,Сброс пуст.
+Your deck is empty.,Your deck is empty.,Колода пуста.
+Nobody to choose.,Nobody to choose.,Некого выбрать.
+The %s hands the decree to the %s.,The %s hands the decree to the %s.,%s поручает указ: теперь его делает %s.
+Rumour: the %s put nothing on this decree (yet).,Rumour: the %s put nothing on this decree (yet).,Слух: %s пока ничего не положил(а) на этот указ.
+"Rumour: the %s put ""%s"".","Rumour: the %s put ""%s"".",Слух: %s положил(а) «%s».
+You draw %d cards.,You draw %d cards.,Ты берёшь карт: %d.
+Your discard pile goes back into the deck.,Your discard pile goes back into the deck.,Сброс вернулся в колоду.
+"Mirror: the Favourite used the skill of the %s, whom he helped.","Mirror: the Favourite used the skill of the %s, whom he helped.","Зеркало: Фаворит взял навык того, кому помогал, — %s!"
+Success! The %s gets %dK.,Success! The %s gets %dK.,Успех! %s получает %dK.
+The %s tagged along: +%dK.,The %s tagged along: +%dK.,%s примазался: +%dK.
+Kickback: the %s pockets 3K.,Kickback: the %s pockets 3K.,Откат: %s кладёт в карман 3K.
+Failure!,Failure!,Провал!
+This will have consequences...,This will have consequences...,Это будет иметь последствия...
+Someone squeezed taxes: contentment -1.,Someone squeezed taxes: contentment -1.,Кто-то выжал налоги: довольство −1.
+The king needs a scapegoat. The %s is executed!,The king needs a scapegoat. The %s is executed!,Королю нужен козёл отпущения. %s — казнён(а)!
+Dirt on the executor: double blame.,Dirt on the executor: double blame.,Компромат на исполнителя: вина вдвое.
+Tribunal: the %s sabotaged and takes all the blame.,Tribunal: the %s sabotaged and takes all the blame.,Трибунал: саботировал(а) %s — вся вина на нём (ней).
+Saboteurs exposed: %s share the blame.,Saboteurs exposed: %s share the blame.,Саботажники раскрыты: %s — делят вину.
+The %s shifts half the blame onto the %s.,The %s shifts half the blame onto the %s.,%s сваливает половину вины на: %s.
+The %s takes %s blame.,The %s takes %s blame.,%s получает вины: %s.
+The king takes the %s away from the %s.,The king takes the %s away from the %s.,Король отбирает здание «%s». Было у: %s.
+The people rose up and stormed the palace.,The people rose up and stormed the palace.,Народ восстал и взял дворец штурмом.
+The city is empty. There is nobody left to rule.,The city is empty. There is nobody left to rule.,Город опустел. Править больше некем.
+The enemy army took the city.,The enemy army took the city.,Вражеская армия взяла город.
+Already owned.,Already owned.,У здания уже есть хозяин.
+Costs %dK.,Costs %dK.,Стоит %dK.
+Only next to your own buildings.,Only next to your own buildings.,Купить можно только рядом со своими зданиями.
+The %s buys the %s.,The %s buys the %s.,%s покупает: %s.
+Tithe: +1 coin per day while contentment is 14 or more.,Tithe: +1 coin per day while contentment is 14 or more.,"Десятина: +1 монета в день, пока довольство 14 и больше."
+Counting house: 20% more income.,Counting house: 20% more income.,Счётная палата: доход на 20% больше.
+Mirror: on his own decree he uses the skills of the courtier he last helped (if better).,Mirror: on his own decree he uses the skills of the courtier he last helped (if better).,"Зеркало: на своём указе берёт навыки того, кому помогал последним (если они лучше)."
+The king listens: her first help or sabotage card each round gets +1.,The king listens: her first help or sabotage card each round gets +1.,Король слушает: её первая карта помощи или саботажа за день получает +1.
+Half the blame: the king doesn't want to blame his wife. Gets a Delegate card every 3 days.,Half the blame: the king doesn't want to blame his wife. Gets a Delegate card every 3 days.,Половина вины: король не хочет винить жену. Раз в 3 дня получает карту «Поручить».
+Zeal,Zeal,Усердие
++2 to the decree.,+2 to the decree.,+2 к указу.
+Spoke in the wheel,Spoke in the wheel,Палки в колёса
+-2 to the decree.,-2 to the decree.,−2 к указу.
+Tag along,Tag along,Примазаться
+"If the decree succeeds, you get half the reward too.","If the decree succeeds, you get half the reward too.","Если указ удался, ты тоже получаешь половину награды."
+Delegate,Delegate,Поручить
+Works at once. Play it only if you are the executor. Hand the decree to another courtier.,Works at once. Play it only if you are the executor. Hand the decree to another courtier.,"Действует сразу. Можно сыграть, только если исполнитель — ты. Передай указ другому придворному."
+Rumour,Rumour,Слух
+Works at once. Peek at one hidden card the chosen courtier put on this decree.,Works at once. Peek at one hidden card the chosen courtier put on this decree.,"Действует сразу. Подсмотри одну закрытую карту, которую выбранный придворный положил на этот указ."
+Bribe,Bribe,Подкуп
+Pay 2K: one card of the chosen courtier on this decree doesn't count.,Pay 2K: one card of the chosen courtier on this decree doesn't count.,Заплати 2K: одна карта выбранного придворного на этом указе не считается.
+Dirt,Dirt,Компромат
+"If the executor fails, their blame is doubled.","If the executor fails, their blame is doubled.","Если исполнитель провалит указ, вина ему вдвое."
+Expose saboteurs,Expose saboteurs,Разоблачить
+"If the decree fails, the blame is split among the saboteurs instead of the executor.","If the decree fails, the blame is split among the saboteurs instead of the executor.","Если указ провален, вина делится между саботажниками, а не ложится на исполнителя."
+Shift the blame,Shift the blame,Свалить вину
+"Play it only if you are the executor. On a failure, half of your blame goes to the chosen courtier.","Play it only if you are the executor. On a failure, half of your blame goes to the chosen courtier.","Можно сыграть, только если исполнитель — ты. При провале половина твоей вины уходит выбранному придворному."
+Squeeze taxes,Squeeze taxes,Выжать налоги
+"+3K to you, contentment -1.","+3K to you, contentment -1.","+3K тебе, довольство −1."
+Stash,Stash,Тайник
+At once: draw 2 cards.,At once: draw 2 cards.,Сразу: возьми 2 карты.
+Barracks,Barracks,Казармы
+"+3 to a military decree, +1 to any other.","+3 to a military decree, +1 to any other.","+3 к военному указу, +1 к любому другому."
+Cathedral,Cathedral,Собор
+Remove 1 blame from yourself.,Remove 1 blame from yourself.,Сними с себя 1 вину.
+Mint,Mint,Монетный двор
+At once: shuffle your discard pile back into your deck.,At once: shuffle your discard pile back into your deck.,Сразу: замешай сброс обратно в колоду.
+Market,Market,Рынок
++2 coins.,+2 coins.,+2 монеты.
+Tribunal,Tribunal,Трибунал
+"Your decree only: if it fails and someone sabotaged, all the blame goes to one saboteur.","Your decree only: if it fails and someone sabotaged, all the blame goes to one saboteur.","Только на свой указ: если провал и кто-то саботировал, вся вина на одного саботажника."
+Kickback,Kickback,Откат
+"If the decree succeeds, +3K to you.","If the decree succeeds, +3K to you.","Если указ удался, +3K тебе."
+Absolution,Absolution,Отпущение грехов
+Duel,Duel,Дуэль
+Night whisper,Night whisper,Ночной шёпот
+Fortress,Fortress,Крепость
+Town hall,Town hall,Ратуша
+Tavern,Tavern,Таверна
+Mansion,Mansion,Особняк
+Palace,Palace,Дворец
+Church,Church,Церковь
+Windmill,Windmill,Мельница
+Arena,Arena,Арена
+Smithy,Smithy,Кузница
+Done,Done,Готово
+"Your decree! Help yourself, or hand it on.","Your decree! Help yourself, or hand it on.",Твой указ! Помоги себе картами или поручи другому.
+as the %s,as the %s,как %s
+skill,skill,навык
+cards,cards,карты
+luck,luck,удача
+vs,vs,против
+SUCCESS,SUCCESS,УСПЕХ
+FAILURE,FAILURE,ПРОВАЛ
+Choose a courtier. Right click to cancel.,Choose a courtier. Right click to cancel.,Выбери придворного. Правая кнопка — отмена.
+Card placed face down.,Card placed face down.,Карта легла рубашкой вверх.
+Nobody owns it.,Nobody owns it.,Ничьё.
+Owner: %s,Owner: %s,Хозяин: %s
+"Every day gives the card ""%s"": %s","Every day gives the card ""%s"": %s",Каждый день даёт карту «%s»: %s
+Income: +%d coin per day.,Income: +%d coin per day.,Доход: +%d монета в день.
+Click to buy for %dK.,Click to buy for %dK.,"Нажми, чтобы купить за %dK."
+"skill %d, needs %d","skill %d, needs %d","навык %d, нужно %d"
+Mirror: as the %s,Mirror: as the %s,Зеркало: как %s
+CRISIS,CRISIS,КРИЗИС
+DECREE,DECREE,УКАЗ
+Difficulty %d,Difficulty %d,Сложность %d
++%dK,+%dK,+%dK
+%d cards face down,%d cards face down,Карт рубашкой вверх: %d
+Day %d   Decree %d/%d,Day %d   Decree %d/%d,День %d   Указ %d/%d
+Contentment,Contentment,Довольство
+Population,Population,Население
+War threat,War threat,Угроза войны
+"From your building: comes back every day, vanishes when played.","From your building: comes back every day, vanishes when played.","От твоего здания: приходит каждый день, после розыгрыша исчезает."
+Blame: %s of %d,Blame: %s of %d,Вина: %s из %d
+"Money: %dK, cards in hand: %d","Money: %dK, cards in hand: %d","Деньги: %dK, карт в руке: %d"
+Buildings: %s,Buildings: %s,Здания: %s
+Personal card: [b]%s[/b] - %s,Personal card: [b]%s[/b] - %s,Личная карта: [b]%s[/b] — %s
+Passive: %s,Passive: %s,Пассивка: %s
+Success: %s,Success: %s,Успех: %s
+Failure: %s,Failure: %s,Провал: %s
+"Failure: the executor takes 1 blame, the king may take a building.","Failure: the executor takes 1 blame, the king may take a building.","При провале исполнитель получает 1 вину, король может отобрать здание."
+Part of a chain: it leads to another decree.,Part of a chain: it leads to another decree.,Часть цепочки: за ним последует другой указ.
++%dK to the executor,+%dK to the executor,+%dK исполнителю
+nothing,nothing,ничего
+Choose your courtier,Choose your courtier,Выбери придворного
+"Survive the king's decrees. The last courtier standing wins. If the city falls, everyone loses.","Survive the king's decrees. The last courtier standing wins. If the city falls, everyone loses.",Переживи указы короля. Побеждает последний выживший. Если город падёт — проиграют все.
+Play as the %s,Play as the %s,Играть: %s
+The king needed a scapegoat. It was you.,The king needed a scapegoat. It was you.,Королю нужен был козёл отпущения. Им оказался ты.
+YOU SURVIVED,YOU SURVIVED,ТЫ ВЫЖИЛ
+Everyone else went to the block. The king trusts only you now.,Everyone else went to the block. The king trusts only you now.,Все остальные отправились на плаху. Теперь король доверяет только тебе.
+COUP,COUP,ПЕРЕВОРОТ
+YOU TOOK THE THRONE,YOU TOOK THE THRONE,ТЫ ЗАХВАТИЛ ТРОН
+The Marshal took power in the chaos.,The Marshal took power in the chaos.,В хаосе власть взял Маршал.
+THE CITY FELL,THE CITY FELL,ГОРОД ПАЛ
+Nobody at court survived.,Nobody at court survived.,Из придворных не выжил никто.
+Days at court: %d,Days at court: %d,Дней при дворе: %d
+Play again,Play again,Ещё раз
+HELP,HELP,ПОМОЩЬ
+SABOTAGE,SABOTAGE,САБОТАЖ
+INTRIGUE,INTRIGUE,ИНТРИГА
+ECONOMY,ECONOMY,ДЕНЬГИ
+INSTANT,INSTANT,СРАЗУ
+Influence,Influence,Влияние
+Your own decree: +1. Someone else's decree: -1.,Your own decree: +1. Someone else's decree: -1.,На свой указ: +1. На чужой указ: −1.
+Your own decree: +2. Someone else's decree: -2.,Your own decree: +2. Someone else's decree: -2.,На свой указ: +2. На чужой указ: −2.
+Your own decree: +3. Someone else's decree: -3.,Your own decree: +3. Someone else's decree: -3.,На свой указ: +3. На чужой указ: −3.
+INFLUENCE,INFLUENCE,ВЛИЯНИЕ
+"Henry VIII of England meets Francis I of France near Calais, June 1520.","Henry VIII of England meets Francis I of France near Calais, June 1520.","Генрих VIII Английский встречает Франциска I Французского под Кале, июнь 1520."
+Henry really brought about five thousand people.,Henry really brought about five thousand people.,Генрих действительно привёз около пяти тысяч человек.
+The temporary palace had brick walls up to the waist and canvas painted as stone above.,The temporary palace had brick walls up to the waist and canvas painted as stone above.,"У временного дворца стены были из кирпича по пояс, а выше — холст, расписанный под камень."
+"There was a fountain of red wine, free for everyone.","There was a fountain of red wine, free for everyone.","Там был фонтан с красным вином, бесплатно для всех."
+Wind and rain were a constant worry for the tents.,Wind and rain were a constant worry for the tents.,Ветер и дождь постоянно грозили шатрам.
+Both kings jousted for days.,Both kings jousted for days.,Оба короля сражались на турнире много дней.
+The French king threw ours in a wrestling match. Hush it up,The French king threw ours in a wrestling match. Hush it up,Французский король бросил нашего в борьбе. Замять
+A French chronicler says Francis threw Henry to the ground.,A French chronicler says Francis threw Henry to the ground.,"Французский хронист пишет, что Франциск бросил Генриха на землю."
+Two years later England and France were at war.,Two years later England and France were at war.,Через два года Англия и Франция воевали.
+Order cloth of gold from Italian merchants,Order cloth of gold from Italian merchants,Заказать золотую парчу у итальянских купцов
+The camp got its name from the gold cloth of the tents.,The camp got its name from the gold cloth of the tents.,Лагерь назвали по золотой парче шатров.
+The meeting cost about a year of the crown's income.,The meeting cost about a year of the crown's income.,Встреча стоила примерно годовой доход короны.
+"About 6,000 men from England and Flanders built it.","About 6,000 men from England and Flanders built it.",Его строили около 6000 человек из Англии и Фландрии.
+Gold cloth was so expensive that some nobles sold land to dress for it.,Gold cloth was so expensive that some nobles sold land to dress for it.,"Парча была так дорога, что иные дворяне продавали землю, чтобы одеться."
+Find out what the French really want,Find out what the French really want,"Выяснить, чего на самом деле хотят французы"
+Secretly invite the Emperor before the meeting,Secretly invite the Emperor before the meeting,Тайно пригласить императора до встречи
+Emperor Charles V visited Henry in England just before the meeting.,Emperor Charles V visited Henry in England just before the meeting.,Император Карл V навестил Генриха в Англии прямо перед встречей.
+Henry met Charles V at Gravelines weeks after the feast.,Henry met Charles V at Gravelines weeks after the feast.,Через несколько недель после праздника Генрих встретился с Карлом V в Гравлине.
+Swear to the French it was only a courtesy visit,Swear to the French it was only a courtesy visit,"Поклясться французам, что это был визит вежливости"
+The French believe it. Probably.,The French believe it. Probably.,Французы поверили. Наверное.
+The French know everything.,The French know everything.,Французы знают всё.
+"The Great Fire of London, 2-6 September 1666.","The Great Fire of London, 2-6 September 1666.","Великий лондонский пожар, 2–6 сентября 1666."
+A bakery on Pudding Lane is on fire,A bakery on Pudding Lane is on fire,Горит пекарня на Пудинг-лейн
+The fire started at night in the king's baker's shop.,The fire started at night in the king's baker's shop.,Пожар начался ночью в пекарне королевского пекаря.
+The Mayor looked at the fire and said a woman could put it out. He went back to bed.,The Mayor looked at the fire and said a woman could put it out. He went back to bed.,"Мэр посмотрел на огонь, сказал, что его и женщина потушит, и пошёл спать."
+Firebreaks made with gunpowder finally stopped it.,Firebreaks made with gunpowder finally stopped it.,"Пожар остановили только просеки, сделанные порохом."
+Old St Paul's burned; its lead roof melted into the streets.,Old St Paul's burned; its lead roof melted into the streets.,"Старый собор Святого Павла сгорел, его свинцовая крыша растеклась по улицам."
+"Rumours blamed foreigners, Catholics and the Dutch.","Rumours blamed foreigners, Catholics and the Dutch.","Слухи винили иностранцев, католиков и голландцев."
+Calm the rumours about Dutch spies,Calm the rumours about Dutch spies,Унять слухи о голландских шпионах
+England was at war with the Dutch that year.,England was at war with the Dutch that year.,В тот год Англия воевала с голландцами.
+Mobs attacked foreigners in the streets.,Mobs attacked foreigners in the streets.,Толпы нападали на иностранцев прямо на улицах.
+Check the confession of a French watchmaker,Check the confession of a French watchmaker,Проверить признание французского часовщика
+"Robert Hubert confessed and was hanged, though he reached London two days after the fire started.","Robert Hubert confessed and was hanged, though he reached London two days after the fire started.","Роберт Юбер признался и был повешен, хотя прибыл в Лондон через два дня после начала пожара."
+Christopher Wren drew a city of wide avenues. It was never built.,Christopher Wren drew a city of wide avenues. It was never built.,Кристофер Рен начертил город широких проспектов. Его так и не построили.
+A special Fire Court judged quarrels between owners and tenants.,A special Fire Court judged quarrels between owners and tenants.,Споры хозяев и жильцов разбирал особый Пожарный суд.
+After the fire London was rebuilt in brick and stone.,After the fire London was rebuilt in brick and stone.,После пожара Лондон отстроили из кирпича и камня.
+The rebuilding was paid for by a tax on coal.,The rebuilding was paid for by a tax on coal.,Стройку оплатили налогом на уголь.
+"Philip the Good, Duke of Burgundy, Lille, 17 February 1454.","Philip the Good, Duke of Burgundy, Lille, 17 February 1454.","Филипп Добрый, герцог Бургундский, Лилль, 17 февраля 1454."
+Invite the whole nobility to Lille,Invite the whole nobility to Lille,Созвать всю знать в Лилль
+The pie really held 28 musicians who played during the feast.,The pie really held 28 musicians who played during the feast.,В пироге правда сидели 28 музыкантов и играли весь пир.
+"A lady playing the Church in distress rode in on an elephant, begging for help.","A lady playing the Church in distress rode in on an elephant, begging for help.",Дама в роли страдающей Церкви въехала на слоне и молила о помощи.
+Constantinople had fallen a year before. The duke vowed to win it back.,Constantinople had fallen a year before. The duke vowed to win it back.,Константинополь пал годом раньше. Герцог поклялся его отвоевать.
+No other king wanted to go.,No other king wanted to go.,Ни один другой король не захотел идти.
+The crusade never happened.,The crusade never happened.,Поход так и не состоялся.
+A knight swears not to sit at a table until he fights a Turk,A knight swears not to sit at a table until he fights a Turk,"Рыцарь клянётся не садиться за стол, пока не сразится с турком"
+Knights at the feast made long and odd vows (this one is made up in their spirit).,Knights at the feast made long and odd vows (this one is made up in their spirit).,Рыцари на пиру давали длинные и чудные обеты (этот придуман в их духе).
+Another knight swears not to shave until Constantinople is free,Another knight swears not to shave until Constantinople is free,"Другой рыцарь клянётся не бриться, пока Константинополь не свободен"
+Made up in the spirit of the feast's vows.,Made up in the spirit of the feast's vows.,Придумано в духе обетов того пира.
+Day %d,Day %d,День %d
+THE STORY IS OVER. YOU SURVIVED,THE STORY IS OVER. YOU SURVIVED,ИСТОРИЯ ОКОНЧЕНА. ТЫ ВЫЖИЛ
+The king has found other worries. You keep your head.,The king has found other worries. You keep your head.,У короля новые заботы. Твоя голова при тебе.
+Decree %d,Decree %d,Указ %d
+Decree,Decree,Указ
+Decree %d of %d,Decree %d of %d,Указ %d из %d
+All %d decrees are done. You keep your head.,All %d decrees are done. You keep your head.,Все %d указов позади. Голова на месте.
+Decree 1,Decree 1,Указ 1
+Decree 2,Decree 2,Указ 2
+Decree 3,Decree 3,Указ 3
+Decree 4,Decree 4,Указ 4
+Decree 5,Decree 5,Указ 5
+Decree 6,Decree 6,Указ 6
+Decree 7,Decree 7,Указ 7
+Decree 8,Decree 8,Указ 8
+Decree 9,Decree 9,Указ 9
+Decree 10,Decree 10,Указ 10
+Decree 11,Decree 11,Указ 11
+Decree 12,Decree 12,Указ 12
+Decree 13,Decree 13,Указ 13
+Decree 14,Decree 14,Указ 14
+Decree 15,Decree 15,Указ 15
+Decree 16,Decree 16,Указ 16
+Decree 17,Decree 17,Указ 17
+Decree 18,Decree 18,Указ 18
+Decree 19,Decree 19,Указ 19
+Decree 20,Decree 20,Указ 20
+Works at once. See every card in the chosen courtier's hand.,Works at once. See every card in the chosen courtier's hand.,Действует сразу. Посмотри все карты на руке у выбранного придворного.
+Whisper: the %s holds no cards.,Whisper: the %s holds no cards.,Шёпот: у придворного «%s» на руке пусто.
+Whisper: the %s holds: %s.,Whisper: the %s holds: %s.,Шёпот: %s держит на руке: %s.
+The king was poisoned at his own feast. He survived. The cupbearer was caught with an empty vial and keeps saying one thing: 'I was ordered.',The king was poisoned at his own feast. He survived. The cupbearer was caught with an empty vial and keeps saying one thing: 'I was ordered.',"Короля отравили на его же пиру. Он выжил. Виночерпия схватили с пустым флаконом, и он твердит одно: «Мне приказали»."
+One of you poisoned me. The clues are on the table. Name the culprit by sunset.,One of you poisoned me. The clues are on the table. Name the culprit by sunset.,Меня отравил кто-то из вас. Улики на столе. Назовите виновного до заката.
+The poisoner's name,The poisoner's name,Имя отравителя
+the jingle of spurs,the jingle of spurs,звон шпор
+the smell of incense,the smell of incense,запах ладана
+new coins from the treasury,new coins from the treasury,новые монеты казны
+embroidered gloves,embroidered gloves,вышитые перчатки
+jasmine perfume,jasmine perfume,духи с жасмином
+the seal of a signet ring,the seal of a signet ring,печать на перстне
+The poisoner,The poisoner,Отравитель
+The cupbearer keeps saying: 'I was ordered.' Find out what they held over him.,The cupbearer keeps saying: 'I was ordered.' Find out what they held over him.,"Виночерпий твердит: «Мне приказали». Узнайте, чем его шантажировали."
+Someone close to the throne bought up his debts.,Someone close to the throne bought up his debts.,Его долги выкупил кто-то из ближнего круга.
+The cupbearer hanged himself in his cell. How convenient.,The cupbearer hanged himself in his cell. How convenient.,Виночерпий повесился в камере. Очень удобно.
+A maid saw who gave the cupbearer the vial. Keep her alive until the trial.,A maid saw who gave the cupbearer the vial. Keep her alive until the trial.,"Служанка видела, кто дал виночерпию флакон. Сберегите её до суда."
+"'I didn't see a face, but...'","'I didn't see a face, but...'","«Лица не видела, но…»"
+The maid was found in the well.,The maid was found in the well.,Служанку нашли в колодце.
+Bring me what is left of that wine. I want to know the poison.,Bring me what is left of that wine. I want to know the poison.,"Достаньте остатки того вина. Я хочу знать, что за яд."
+The shopkeeper remembers the buyer.,The shopkeeper remembers the buyer.,Лавочник помнит покупателя.
+"The jug got broken. By accident, of course.","The jug got broken. By accident, of course.","Кувшин разбили. Случайно, конечно."
+The Council,The Council,Совет
+I will name my daughter heir. Win her the votes in the Council.,I will name my daughter heir. Win her the votes in the Council.,Я назову наследницей дочь. Добудьте ей голоса в Совете.
+"She has the votes, by a margin of one.","She has the votes, by a margin of one.","Голоса есть, с перевесом в один."
+The Council asks for 'time to think'.,The Council asks for 'time to think'.,Совет просит «время подумать».
+The oldest councillor says I have lost my mind. Let the Council laugh at him.,The oldest councillor says I have lost my mind. Let the Council laugh at him.,"Старейший советник твердит, что я выжил из ума. Пусть Совет над ним посмеётся."
+The councillor was booed.,The councillor was booed.,Советника освистали.
+They laughed at the king.,They laughed at the king.,Посмеялись над королём.
+The vote is tomorrow. Make sure none of our councillors 'falls ill'.,The vote is tomorrow. Make sure none of our councillors 'falls ill'.,Голосование завтра. Чтобы ни один наш советник не «заболел».
+All came. My daughter is heir by the Council's will.,All came. My daughter is heir by the Council's will.,Все пришли. Дочь — наследница по решению Совета.
+Two took ill with their stomachs. The vote is put off.,Two took ill with their stomachs. The vote is put off.,Двое слегли с животом. Решение отложено.
+Rumours,Rumours,Слухи
+Leaflets say I am dying. Find who prints them.,Leaflets say I am dying. Find who prints them.,"По городу ходят листовки, что я при смерти. Найдите, кто их печатает."
+The printers were paid by someone from the palace.,The printers were paid by someone from the palace.,Печатникам платил кто-то из дворца.
+Now there are twice as many leaflets.,Now there are twice as many leaflets.,Листовок стало вдвое больше.
+I will ride through the city. Make sure everyone sees I am alive.,I will ride through the city. Make sure everyone sees I am alive.,"Я проеду по городу. Устройте так, чтобы все видели, что я жив."
+The crowd cheers: 'Long live the king!',The crowd cheers: 'Long live the king!',Толпа кричит «Да здравствует король!»
+The king fell asleep in the carriage. The crowd decided he was dead.,The king fell asleep in the carriage. The crowd decided he was dead.,Король уснул в карете. Толпа решила — помер.
+Convince the city elders that the king is well.,Convince the city elders that the king is well.,"Убедите городских старшин, что король здоров."
+The elders swear they saw the king hale and hearty.,The elders swear they saw the king hale and hearty.,"Старшины клянутся, что видели короля бодрым."
+The elders are sure they saw a double.,The elders are sure they saw a double.,"Старшины уверены, что видели двойника."
+The brother,The brother,Брат
+My brother smiles too often. Find out what he is plotting.,My brother smiles too often. Find out what he is plotting.,"Мой брат слишком часто улыбается. Узнайте, что он затевает."
+My brother is sending letters across the river.,My brother is sending letters across the river.,Брат шлёт письма за реку.
+My brother knows he is being watched.,My brother knows he is being watched.,"Брат знает, что за ним следят."
+My brother sends letters across the river. Get me one.,My brother sends letters across the river. Get me one.,Брат шлёт письма за реку. Добудьте хоть одно.
+He writes of a 'friend at court' who arranged the feast.,He writes of a 'friend at court' who arranged the feast.,"Брат пишет о «друге при дворе», который всё устроил на пиру."
+The letter burned in the fireplace. My brother warmed his hands.,The letter burned in the fireplace. My brother warmed his hands.,Письмо сгорело в камине. Брат грел руки.
+My brother has a best friend. Make him my friend.,My brother has a best friend. Make him my friend.,У брата есть лучший друг. Пусть он станет моим другом.
+My brother's friend is now the king's friend.,My brother's friend is now the king's friend.,Друг брата теперь друг короля.
+The friend told my brother everything.,The friend told my brother everything.,Друг рассказал брату всё.
+The founder's crown,The founder's crown,Корона основателя
+My brother claims the old law bars a daughter. Find the true law.,My brother claims the old law bars a daughter. Find the true law.,"Брат твердит, что по старому закону дочь не наследует. Найдите настоящий закон."
+"The law is on our side, if the founder's crown is found.","The law is on our side, if the founder's crown is found.",Закон за нас — если найдётся корона основателя.
+There was a fire in the archive. Remarkably timely.,There was a fire in the archive. Remarkably timely.,В архиве был пожар. Удивительно вовремя.
+My grandfather pawned the founder's crown to a moneylender. Buy it back.,My grandfather pawned the founder's crown to a moneylender. Buy it back.,Корону основателя мой дед заложил ростовщику. Выкупите её.
+The crown is bought back.,The crown is bought back.,Корона выкуплена.
+The moneylender sold it to my brother.,The moneylender sold it to my brother.,Ростовщик продал её брату.
+Bring the crown to the palace in one piece.,Bring the crown to the palace in one piece.,Довезите корону до дворца целой.
+The crown is in the treasury.,The crown is in the treasury.,Корона в сокровищнице.
+The crown arrived. Dented.,The crown arrived. Dented.,Корону довезли. Помятой.
+Envoys from across the river,Envoys from across the river,Послы из-за реки
+Envoys are coming from across the river. Give them a welcome they won't forget.,Envoys are coming from across the river. Give them a welcome they won't forget.,"Из-за реки едут послы. Устройте приём, которого они не забудут."
+The envoys are impressed.,The envoys are impressed.,Послы под впечатлением.
+"The envoy got sick from oysters. 'Poison again,' everyone thought.","The envoy got sick from oysters. 'Poison again,' everyone thought.","Посол отравился устрицами. «Опять яд», — решили все."
+The envoy is bored. Amuse him while I think.,The envoy is bored. Amuse him while I think.,"Посол скучает. Развлеките его, пока я думаю."
+The envoy laughed till he cried.,The envoy laughed till he cried.,Посол смеялся до слёз.
+The envoy went hunting with my brother.,The envoy went hunting with my brother.,Посол уехал охотиться с моим братом.
+Our merchants and theirs brawled at the pier. Make peace before the envoys leave.,Our merchants and theirs brawled at the pier. Make peace before the envoys leave.,Наши и их купцы подрались на пристани. Помирите их до отъезда послов.
+A trade peace is signed.,A trade peace is signed.,Торговый мир подписан.
+The pier is on fire.,The pier is on fire.,Пристань горит.
+Matchmaking,Matchmaking,Сватовство
+My daughter must marry. Arrange a showing of suitors.,My daughter must marry. Arrange a showing of suitors.,Дочери пора замуж. Устройте смотрины женихов.
+Suitors came from every side.,Suitors came from every side.,Женихи съехались со всех сторон.
+One came. Deaf.,One came. Deaf.,Приехал один. Глухой.
+My daughter quarrelled with the best suitor. Reconcile them.,My daughter quarrelled with the best suitor. Reconcile them.,Дочь поругалась с лучшим женихом. Помирите их.
+They are dancing.,They are dancing.,Они танцуют.
+The suitor left. Across the river.,The suitor left. Across the river.,Жених уехал. За реку.
+My daughter had a romance with a groom. The suitor must not find out.,My daughter had a romance with a groom. The suitor must not find out.,У дочери был роман с конюхом. Жених не должен узнать.
+"The groom went far away, with gifts.","The groom went far away, with gifts.",Конюх уехал далеко и с подарками.
+The suitor found out. The groom also left across the river.,The suitor found out. The groom also left across the river.,Жених узнал. Конюх тоже уехал за реку.
+Recovery feast,Recovery feast,Праздник выздоровления
+I have recovered. Throw a feast the city will remember.,I have recovered. Throw a feast the city will remember.,"Я выздоровел. Устройте праздник, чтобы город это запомнил."
+The city celebrates for three days.,The city celebrates for three days.,Город гуляет три дня.
+It rained. The city remembers the rain.,It rained. The city remembers the rain.,Пошёл дождь. Город запомнил дождь.
+I am bored in bed. Amuse me.,I am bored in bed. Amuse me.,Мне скучно лежать в постели. Развлеките меня.
+The king laughs for the first time since the poison.,The king laughs for the first time since the poison.,Король смеётся впервые после яда.
+The king forbade such jokes.,The king forbade such jokes.,Король велел больше так не шутить.
+"At the feast, let no one come near me with a cup.","At the feast, let no one come near me with a cup.","На празднике проследите, чтобы никто не подошёл ко мне с кубком."
+The king lives. Someone was hanging around the cups.,The king lives. Someone was hanging around the cups.,Король жив. Кто-то крутился у кубков.
+"Someone offered a cup. The king didn't drink, but got a fright.","Someone offered a cup. The king didn't drink, but got a fright.","Кто-то подал кубок. Король не выпил, но испугался."
+Conspiracy in the capital,Conspiracy in the capital,Заговор в столице
+My brother wants to seize my daughter. Hide her.,My brother wants to seize my daughter. Hide her.,Брат хочет схватить мою дочь. Спрячьте её.
+My daughter is somewhere safe.,My daughter is somewhere safe.,Дочь в надёжном месте.
+My daughter is with my brother. 'As a guest'.,My daughter is with my brother. 'As a guest'.,Дочь у брата. «В гостях».
+The palace guard is eyeing my brother. Win it back.,The palace guard is eyeing my brother. Win it back.,Дворцовая стража поглядывает на брата. Верните её мне.
+The guard cheers 'Long live the king!' again.,The guard cheers 'Long live the king!' again.,Стража снова кричит «Да здравствует король!»
+Half the guard wears my brother's colours.,Half the guard wears my brother's colours.,Половина стражи уже носит цвета брата.
+Let the whole court see what my brother really is.,Let the whole court see what my brother really is.,"Пусть весь двор увидит, кто мой брат на самом деле."
+The court turned away from my brother.,The court turned away from my brother.,Двор отвернулся от брата.
+The court applauded my brother.,The court applauded my brother.,Двор аплодировал брату.
+Bread riot,Bread riot,Хлебный бунт
+A mob is at the gates. Talk them into going home.,A mob is at the gates. Talk them into going home.,Толпа у ворот. Уговорите её разойтись.
+The mob went home.,The mob went home.,Толпа разошлась по домам.
+The mob is breaking the gates.,The mob is breaking the gates.,Толпа ломает ворота.
+The merchants locked the grain stores. Get the bread.,The merchants locked the grain stores. Get the bread.,Купцы заперли склады с зерном. Достаньте хлеб.
+The stores are open.,The stores are open.,Склады открыты.
+The stores burned down. Nobody knows who did it.,The stores burned down. Nobody knows who did it.,Склады сгорели. Кто — неизвестно.
+Hand out bread so that they thank me.,Hand out bread so that they thank me.,"Раздайте хлеб так, чтобы благодарили меня."
+The city praises the king.,The city praises the king.,Город славит короля.
+The city praises whoever handed it out.,The city praises whoever handed it out.,"Город славит того, кто раздавал."
+Envoy with an ultimatum,Envoy with an ultimatum,Посол с ультиматумом
+The envoy brought an ultimatum. Stall while I think.,The envoy brought an ultimatum. Stall while I think.,"Посол привёз ультиматум. Тяните время, пока я думаю."
+The envoy is on his third day of feasting.,The envoy is on his third day of feasting.,Посол третий день на пиру.
+The envoy wants an answer by morning.,The envoy wants an answer by morning.,Посол требует ответа к утру.
+They hold my nephew hostage. Bring him back.,They hold my nephew hostage. Bring him back.,Они держат моего племянника заложником. Верните его.
+My nephew is home.,My nephew is home.,Племянник дома.
+My nephew was taken further across the river.,My nephew was taken further across the river.,Племянника увезли дальше за реку.
+Find a way to make peace with our neighbour other than land.,Find a way to make peace with our neighbour other than land.,"Найдите, чем нам помириться с соседом, кроме земель."
+The neighbour agrees to a wedding and a toll.,The neighbour agrees to a wedding and a toll.,Сосед согласен на свадьбу и пошлину.
+The neighbour wants land. And a wedding.,The neighbour wants land. And a wedding.,Сосед хочет земли. И свадьбу.
+Second attempt,Second attempt,Второе покушение
+A snake was found in my bed. Find who put it there.,A snake was found in my bed. Find who put it there.,"В моей постели нашли змею. Найдите, кто её подложил."
+The same hand as at the feast.,The same hand as at the feast.,"Тот же почерк, что на пиру."
+The royal cat ate the snake.,The royal cat ate the snake.,Змею съел королевский кот.
+Today I dine with envoys. Make sure I live to dessert.,Today I dine with envoys. Make sure I live to dessert.,"Сегодня я обедаю с послами. Сделайте так, чтобы я дожил до десерта."
+The king lived to dessert.,The king lived to dessert.,Король дожил до десерта.
+The king was wounded with a fruit knife.,The king was wounded with a fruit knife.,Король ранен ножом для фруктов.
+No one must know I am wounded.,No one must know I am wounded.,"Никто не должен знать, что я ранен."
+The court thinks the king just limps.,The court thinks the king just limps.,"Двор думает, что король просто хромает."
+The whole city knows the king is wounded.,The whole city knows the king is wounded.,"Весь город знает, что король ранен."
+Two Councils,Two Councils,Двойной совет
+My brother called his own Council. Lure at least three away.,My brother called his own Council. Lure at least three away.,Брат созвал свой Совет. Переманите оттуда хоть троих.
+Three came back.,Three came back.,Трое вернулись.
+Two more left.,Two more left.,Ушли ещё двое.
+Make his Council a laughing stock.,Make his Council a laughing stock.,Пусть его Совет станет посмешищем.
+The whole city laughs at my brother's Council.,The whole city laughs at my brother's Council.,Над Советом брата смеётся весь город.
+They laugh at both Councils.,They laugh at both Councils.,Смеются над обоими Советами.
+My Council must meet first. Arrange it.,My Council must meet first. Arrange it.,Мой Совет должен собраться первым. Устройте это.
+Our Council was first.,Our Council was first.,Наш Совет успел первым.
+My brother was first.,My brother was first.,Брат успел первым.
+The heir's wedding,The heir's wedding,Свадьба наследницы
+The wedding is in a week. Make it worthy.,The wedding is in a week. Make it worthy.,Свадьба через неделю. Устройте её достойно.
+The wedding will be remembered for years.,The wedding will be remembered for years.,Свадьбу запомнят надолго.
+The cake fell on the groom.,The cake fell on the groom.,Торт рухнул на жениха.
+The guests from across the river are bored. Amuse them.,The guests from across the river are bored. Amuse them.,Гости из-за реки скучают. Развлеките их.
+The guests dance till dawn.,The guests dance till dawn.,Гости пляшут до утра.
+The guests left before dawn.,The guests left before dawn.,Гости уехали до утра.
+My brother plans something for the wedding. Keep the groom safe.,My brother plans something for the wedding. Keep the groom safe.,Брат что-то задумал на свадьбу. Сберегите жениха.
+The groom is alive and married.,The groom is alive and married.,Жених жив и женат.
+The groom fled from the altar.,The groom fled from the altar.,Жених сбежал прямо из-под венца.
+Coronation of the heir,Coronation of the heir,Коронация наследницы
+Find which nobles will not come to swear.,Find which nobles will not come to swear.,"Найдите, кто из знати не придёт присягать."
+The list is short.,The list is short.,Список короткий.
+The list is long.,The list is long.,Список длинный.
+Get every one of them to swear.,Get every one of them to swear.,Добейтесь присяги каждого.
+Everyone swears.,Everyone swears.,Присягают все.
+Half of them swear.,Half of them swear.,Присягает половина.
+The crown must be on her head by noon. Nothing may go wrong.,The crown must be on her head by noon. Nothing may go wrong.,Корона должна быть на её голове к полудню. Ничего не должно сорваться.
+The heir is crowned.,The heir is crowned.,Наследница коронована.
+"Crowned, but my brother fled across the river.","Crowned, but my brother fled across the river.","Коронована, но брат бежал за реку."
+The brother's trial,The brother's trial,Суд над братом
+Find a witness against my brother.,Find a witness against my brother.,Найдите свидетеля против моего брата.
+There is a witness.,There is a witness.,Свидетель есть.
+The witnesses keep silent.,The witnesses keep silent.,Свидетели молчат.
+Keep the witness safe until the trial.,Keep the witness safe until the trial.,Сберегите свидетеля до суда.
+The witness reached the trial.,The witness reached the trial.,Свидетель дошёл до суда.
+The witness changed his mind. Suddenly.,The witness changed his mind. Suddenly.,Свидетель передумал. Внезапно.
+Convince the judges my brother is guilty.,Convince the judges my brother is guilty.,"Убедите судей, что брат виновен."
+My brother is in the tower.,My brother is in the tower.,Брат в башне.
+MY BROTHER TAKES THE THRONE.,MY BROTHER TAKES THE THRONE.,БРАТ НА ТРОНЕ.
+A foreign army at the walls,A foreign army at the walls,Иноземное войско у стен
+Talk their general out of attacking before morning.,Talk their general out of attacking before morning.,Уговорите их полководца не атаковать до утра.
+The army waits for morning.,The army waits for morning.,Войско ждёт утра.
+The army is at the gates.,The army is at the gates.,Войско у ворот.
+Get us at least one ally.,Get us at least one ally.,Достаньте нам хоть одного союзника.
+An ally was found.,An ally was found.,Союзник нашёлся.
+The allies are 'on their way'.,The allies are 'on their way'.,Союзники «в пути».
+Arrange talks on the bridge.,Arrange talks on the bridge.,Устройте переговоры на мосту.
+Peace at the cost of land.,Peace at the cost of land.,Мир ценой земель.
+THE NEIGHBOUR DICTATES TERMS.,THE NEIGHBOUR DICTATES TERMS.,СОСЕД ДИКТУЕТ ВОЛЮ.
+The palace on fire,The palace on fire,Дворец в огне
+Get my daughter out of the palace.,Get my daughter out of the palace.,Выведите мою дочь из дворца.
+My daughter is out of the palace.,My daughter is out of the palace.,Дочь вне дворца.
+My daughter is in the hands of the mob.,My daughter is in the hands of the mob.,Дочь в руках толпы.
+Save the founder's crown.,Save the founder's crown.,Спасите корону основателя.
+The crown is saved.,The crown is saved.,Корона спасена.
+The crown was carried off.,The crown was carried off.,Корону унесли.
+Talk the mob into letting the king through.,Talk the mob into letting the king through.,Уговорите толпу пропустить короля.
+The king is saved.,The king is saved.,Король спасён.
+THE PEOPLE TOOK THE PALACE.,THE PEOPLE TOOK THE PALACE.,НАРОД ВЗЯЛ ДВОРЕЦ.
+Clue: %s.,Clue: %s.,Улика: %s.
+The poisoner was the %s. Executed.,The poisoner was the %s. Executed.,Отравителем был(а) %s. Казнь.
+The clues point at the %s. Executed.,The clues point at the %s. Executed.,Улики указали на: %s. Казнь.
+The real poisoner was the %s.,The real poisoner was the %s.,Настоящий отравитель — %s.
+The clues pointed at you. The king needed a scapegoat.,The clues pointed at you. The king needed a scapegoat.,Улики указали на тебя. Королю был нужен виноватый.
+THE STORY IS OVER,THE STORY IS OVER,ИСТОРИЯ ОКОНЧЕНА
+%s: %s.,%s: %s.,%s: %s.
+won,won,выигран
+lost,lost,проигран
+It points at the %s.,It points at the %s.,Она указывает на: %s.
+Their buildings are free.,Their buildings are free.,Его здания свободны.
+Play,Play,Играть
+"Works at once. Play it only if you are the executor. Challenge a courtier who has already put cards here. Everyone else's cards go back to their hands; only yours and theirs count, and both may add more. On a failure, whoever put less influence takes the blame.","Works at once. Play it only if you are the executor. Challenge a courtier who has already put cards here. Everyone else's cards go back to their hands; only yours and theirs count, and both may add more. On a failure, whoever put less influence takes the blame.","Действует сразу. Можно сыграть, только если исполнитель — ты. Вызови придворного, который уже положил сюда карты. Карты остальных возвращаются им в руку; считаются только твои и его, оба могут докинуть. При провале вину берёт тот, у кого меньше влияния."
+Remove 2 blame from yourself.,Remove 2 blame from yourself.,Снять 2 вины с себя.
+City defender: +1 card per day while the war threat is 14 or more.,City defender: +1 card per day while the war threat is 14 or more.,"Защитник города: +1 карта в день, пока угроза войны 14 и больше."
+"Coup: the city falls while he lives, and he takes power.","Coup: the city falls while he lives, and he takes power.","Переворот: город пал, пока он жив, и он берёт власть."
+A content flock: contentment 12 or more at the end.,A content flock: contentment 12 or more at the end.,Довольная паства: довольство 12 и больше в конце.
+The richest at court: the most money and bought buildings at the end.,The richest at court: the most money and bought buildings at the end.,Богаче всех при дворе: больше всех денег и купленных зданий в конце.
+Secretly the brother's man: the brother takes the throne or flees across the river.,Secretly the brother's man: the brother takes the throne or flees across the river.,Тайно человек брата: брат на троне или бежал за реку.
+The daughter must NOT be crowned: the throne goes to her child by the king.,The daughter must NOT be crowned: the throne goes to her child by the king.,Дочь НЕ должна быть коронована: трон достанется её ребёнку от короля.
+Her daughter crowned.,Her daughter crowned.,Её дочь коронована.
+A duel is on: only the duellists play.,A duel is on: only the duellists play.,Идёт дуэль: играют только дуэлянты.
+There is a duel already.,There is a duel already.,Дуэль уже идёт.
+The %s challenges the %s to a duel!,The %s challenges the %s to a duel!,%s вызывает на дуэль: %s!
+Duel with the %s: the other cards went back to their owners.,Duel with the %s: the other cards went back to their owners.,Дуэль с: %s. Остальные карты вернулись владельцам.
+Duel: influence %d against %d.,Duel: influence %d against %d.,Дуэль: влияние %d против %d.
+The %s loses.,The %s loses.,Проиграл(а): %s.
+A draw.,A draw.,Ничья.
+The duel decides: the %s takes the blame.,The duel decides: the %s takes the blame.,Дуэль решила: вину берёт %s.
+Absolution: the %s forgives himself.,Absolution: the %s forgives himself.,Отпущение: %s прощает сам себя.
+YOU WON,YOU WON,ТЫ ПОБЕДИЛ
+Your secret goal: %s,Your secret goal: %s,Твоя тайная цель: %s
+Done.,Done.,Выполнена.
+Not done.,Not done.,Не выполнена.
+Secret goals fulfilled: %s,Secret goals fulfilled: %s,Тайные цели выполнили: %s
+nobody,nobody,никто
+(already used),(already used),(уже использован)
+Absolution: the %s forgives himself a little.,Absolution: the %s forgives himself a little.,Отпущение: %s немного прощает себя.
+"After the reveal you take the strongest minus card someone else put on this decree into your hand, instead of their discard.","After the reveal you take the strongest minus card someone else put on this decree into your hand, instead of their discard.",После вскрытия забираешь себе в руку самую сильную чужую карту с минусом на этом указе — вместо их сброса.
+"Works at once. Name a card. If the chosen courtier holds it, they must put it on this decree.","Works at once. Name a card. If the chosen courtier holds it, they must put it on this decree.","Действует сразу. Назови карту. Если она есть у выбранного придворного, он обязан положить её на этот указ."
+Works at once. Swap hands with the chosen courtier.,Works at once. Swap hands with the chosen courtier.,Действует сразу. Поменяйся рукой с выбранным придворным.
+Bread monopoly: the %s earns %d on the hunger.,Bread monopoly: the %s earns %d on the hunger.,"Хлебная монополия: %s наживается на голоде, +%d."
+"Bread monopoly: when contentment drops, +1K per point.","Bread monopoly: when contentment drops, +1K per point.","Хлебная монополия: когда довольство падает, +1K за каждое очко."
+Caprice! The Mistress sent your card back: put another one.,Caprice! The Mistress sent your card back: put another one.,Каприз! Фаворитка вернула тебе карту — положи другую.
+"Caprice: click someone else's card to send it back, or skip.","Caprice: click someone else's card to send it back, or skip.","Каприз: нажми на чужую карту, чтобы вернуть её владельцу, или пропусти."
+"Caprice: once a day, after the reveal, she sends one card of another courtier back; its owner must put another one, face up.","Caprice: once a day, after the reveal, she sends one card of another courtier back; its owner must put another one, face up.","Каприз: раз в день, после вскрытия, она возвращает одну чужую карту владельцу; тот обязан положить другую, в открытую."
+"Caprice: the Mistress sends the %s's ""%s"" back.","Caprice: the Mistress sends the %s's ""%s"" back.",Каприз: Фаворитка возвращает карту (%s) — «%s».
+Confiscation,Confiscation,Конфискация
+"Confiscation: the %s takes the %s's ""%s"".","Confiscation: the %s takes the %s's ""%s"".",Конфискация: %s забирает у %s карту «%s».
+Drill: on decrees with Military his influence cards count double.,Drill: on decrees with Military his influence cards count double.,Строй: на указах с Военным делом его карты влияния считаются вдвойне.
+Drill: the Marshal's influence counts double on a military decree.,Drill: the Marshal's influence counts double on a military decree.,Строй: на военном указе влияние Маршала вдвойне.
+Exchange,Exchange,Обмен
+Forged blade: once a day your first influence card is 2 stronger.,Forged blade: once a day your first influence card is 2 stronger.,Кованый клинок: раз в день твоя первая карта влияния сильнее на 2.
+Forged blade: the %s's card is 2 stronger.,Forged blade: the %s's card is 2 stronger.,Кованый клинок: карта — %s — сильнее на 2.
+Half the blame: the king doesn't want to blame his wife.,Half the blame: the king doesn't want to blame his wife.,Половина вины: король не хочет винить жену.
+His cut: +1K whenever someone else gets a decree reward.,His cut: +1K whenever someone else gets a decree reward.,"Свой процент: +1K, когда награду за указ получает кто-то другой."
+His cut: the Treasurer gets 1K.,His cut: the Treasurer gets 1K.,Свой процент: Казначею 1K.
+"Humility: if his decree fails and nobody put a minus, he takes only half the blame. He may absolve himself: 2K for half a blame (the money goes to the king).","Humility: if his decree fails and nobody put a minus, he takes only half the blame. He may absolve himself: 2K for half a blame (the money goes to the king).","Смирение: если его указ провален, а минусов никто не ставил, он получает половину вины. Может сам себе отпустить грех: 2K за половину вины (деньги уходят королю)."
+"Humility: nobody put a minus, the Bishop takes half.","Humility: nobody put a minus, the Bishop takes half.","Смирение: минусов не было, Епископу половина вины."
+"If the decree fails, the blame is split among those who put a minus instead of the executor, and each of them pays you 1K.","If the decree fails, the blame is split among those who put a minus instead of the executor, and each of them pays you 1K.","Если указ провален, вину вместо исполнителя делят те, кто поставил минус, и каждый из них платит тебе 1K."
+Income: +%dK per day.,Income: +%dK per day.,Доход: +%dK в день.
+Indulgence bought: blame -0.5.,Indulgence bought: blame -0.5.,"Индульгенция куплена: вина −0,5."
+Indulgence: %dK,Indulgence: %dK,Индульгенция: %dK
+Mine stays mine: the first card he puts on a decree each day comes back to his hand.,Mine stays mine: the first card he puts on a decree each day comes back to his hand.,"Своё не отдаю: первая карта, которую он кладёт на указ за день, возвращается в руку."
+"Mirror: on your own decree you use the skill of the courtier you last helped, if it's better.","Mirror: on your own decree you use the skill of the courtier you last helped, if it's better.","Зеркало: на своём указе берёшь навык того, кому помогал последним, если он лучше."
+"Mirror: the %s used the skill of the %s, whom they helped.","Mirror: the %s used the skill of the %s, whom they helped.","Зеркало: %s взял навык того, кому помогал, — %s."
+Name a card:,Name a card:,Назови карту:
+No caprice,No caprice,Без каприза
+"Not going alone: when your decree fails, whoever put the biggest minus on it gets +0.5 blame. If you are executed, whoever gave you the last blame gets +1 blame.","Not going alone: when your decree fails, whoever put the biggest minus on it gets +0.5 blame. If you are executed, whoever gave you the last blame gets +1 blame.","Не уйду один: если твой указ провален, тот, кто положил на него самый большой минус, получает +0.5 вины. Если тебя казнят, тот, кто дал тебе последнюю вину, получает +1 вину."
+Not going alone: the %s gets 1 blame.,Not going alone: the %s gets 1 blame.,Не уйду один: %s получает 1 вину.
+"Old soldier: once per game the execution doesn't happen, your blame drops to 2.","Old soldier: once per game the execution doesn't happen, your blame drops to 2.","Старый солдат: один раз за игру казнь не срабатывает, вина падает до 2."
+Old soldier: the %s escapes the axe this once.,Old soldier: the %s escapes the axe this once.,Старый солдат: %s в этот раз уходит от топора.
+Put a card that goes on the decree.,Put a card that goes on the decree.,"Положи карту, которая кладётся на указ."
+Remove half a blame from yourself.,Remove half a blame from yourself.,Снять с себя половину вины.
+"Selling indulgences: anyone may pay the owner 2K to remove half a blame. Sunday sermon: while the Bishop owns it, contentment +1 each day.","Selling indulgences: anyone may pay the owner 2K to remove half a blame. Sunday sermon: while the Bishop owns it, contentment +1 each day.","Торговля индульгенциями: любой может заплатить владельцу 2K и снять с себя половину вины. Воскресная проповедь: пока Собор у Епископа, довольство +1 каждый день."
+Sunday sermon: contentment +1.,Sunday sermon: contentment +1.,Воскресная проповедь: довольство +1.
+The %s buys an indulgence from the %s: blame -%s.,The %s buys an indulgence from the %s: blame -%s.,%s покупает индульгенцию у %s: вина −%s.
+The %s has nothing to put instead.,The %s has nothing to put instead.,%s: класть взамен нечего.
+The %s offers you an indulgence: 2K for half a blame.,The %s offers you an indulgence: 2K for half a blame.,%s предлагает индульгенцию: 2K за половину вины.
+"The %s puts ""%s"" instead, face up.","The %s puts ""%s"" instead, face up.","%s кладёт взамен «%s», в открытую."
+The %s swaps hands with the %s.,The %s swaps hands with the %s.,%s меняется рукой с: %s.
+"The king's mercy: if your decree fails, all your cards on it come back to your hand.","The king's mercy: if your decree fails, all your cards on it come back to your hand.","Милость короля: если твой указ провален, все твои карты с него возвращаются в руку."
+The king's mercy: the %s's cards come back.,The king's mercy: the %s's cards come back.,Милость короля: карты возвращаются — %s.
+The king's whisper: the %s must put a card on this decree.,The king's whisper: the %s must put a card on this decree.,Шёпот королю: %s обязан положить карту на этот указ.
+Tribunal: the %s put a minus and takes all the blame.,Tribunal: the %s put a minus and takes all the blame.,Трибунал: %s поставил минус и получает всю вину.
+While you own it: %s,While you own it: %s,Пока здание твоё: %s
+Whisper to the king,Whisper to the king,Нашептать королю
+"Whisper to the king: the %s had to put ""%s"".","Whisper to the king: the %s had to put ""%s"".",Нашептать королю: %s пришлось положить «%s».
+"Whisper to the king: the %s has no ""%s"" to put.","Whisper to the king: the %s has no ""%s"" to put.",Нашептать королю: у %s нет «%s».
+"Whisper to the king: you had to put ""%s"".","Whisper to the king: you had to put ""%s"".",Нашептать королю: тебе пришлось положить «%s».
+You swap hands with the %s.,You swap hands with the %s.,Ты меняешься рукой с: %s.
+"Play it only if you are the executor. On a failure, if someone put a minus, all the blame goes to one of them.","Play it only if you are the executor. On a failure, if someone put a minus, all the blame goes to one of them.","Можно сыграть, только если исполнитель — ты. При провале, если кто-то поставил минус, вся вина на одного из них."
+Click to begin,Click to begin,"Нажми, чтобы начать"
+Got it,Got it,Понятно
+For a failure the executor takes the blame. Three blames - execution.,For a failure the executor takes the blame. Three blames - execution.,За провал вину получает исполнитель. Три вины — казнь.
+"The city scales are shared. Contentment or population at 0, or war at 20 - everyone loses.","The city scales are shared. Contentment or population at 0, or war at 20 - everyone loses.","Шкалы города общие для всех. Довольство или население на нуле, угроза войны на 20 — проиграют все."
+"Own decree +%d, someone else's -%d","Own decree +%d, someone else's -%d","Свой указ +%d, чужой −%d"
+"Played at once and face up, not at the reveal.","Played at once and face up, not at the reveal.","Играется сразу и в открытую, а не при раскрытии."
+Failure: blame to the executor.,Failure: blame to the executor.,Провал — вина исполнителю.
+Success: half the reward to you.,Success: half the reward to you.,Успех — тебе половина награды.
+At once: peek at one of their cards.,At once: peek at one of their cards.,Сразу: подсмотреть одну его карту.
+2K: one of their cards doesn't count.,2K: one of their cards doesn't count.,2K: одна его карта не считается.
+Failure: the executor's blame doubles.,Failure: the executor's blame doubles.,Провал — вина исполнителя ×2.
+Failure: blame and 1K from each saboteur.,Failure: blame and 1K from each saboteur.,Провал — вина и 1K с каждого саботажника.
+Failure: half your blame to another.,Failure: half your blame to another.,Провал — половина вины другому.
+"+3K, contentment -1.","+3K, contentment -1.","+3K, довольство −1."
+Failure: all the blame to one saboteur.,Failure: all the blame to one saboteur.,Провал — вся вина одному саботажнику.
+Success: +3K to you.,Success: +3K to you.,Успех — тебе +3K.
+Only your cards and your rival's count.,Only your cards and your rival's count.,Считаются только твои карты и соперника.
+At once: see their whole hand.,At once: see their whole hand.,Сразу: увидеть всю его руку.
+At once: hand your decree to another.,At once: hand your decree to another.,Сразу: передать свой указ другому.
+Take the strongest minus into your hand.,Take the strongest minus into your hand.,Забрать сильнейший чужой минус в руку.
+At once: swap hands with them.,At once: swap hands with them.,Сразу: обменяться с ним руками.
+Name a card: they must put it.,Name a card: they must put it.,Назови карту — он обязан её положить.
+Begin,Begin,Начать
+blame to the executor,blame to the executor,вина исполнителю
+Your own decree: +5. Someone else's decree: -5. Dealt only if you own 3 buildings or more.,Your own decree: +5. Someone else's decree: -5. Dealt only if you own 3 buildings or more.,"Свой указ: +5. Чужой указ: -5. Приходит в руку, только если у тебя 3 здания или больше."
+Your own decree: +9. Someone else's decree: -9. Dealt only if you own 3 buildings or more.,Your own decree: +9. Someone else's decree: -9. Dealt only if you own 3 buildings or more.,"Свой указ: +9. Чужой указ: -9. Приходит в руку, только если у тебя 3 здания или больше."
+EPIC,EPIC,ЭПИЧЕСКАЯ
+LEGENDARY,LEGENDARY,ЛЕГЕНДАРНАЯ
+Purse,Purse,Кошелёк
+"Money on the decree, face down like influence: your own decree +1, someone else's -1 per point. The 1st point costs 1K, the 2nd 2K, the 3rd 3K; up to 3. The money goes to the king's treasury.","Money on the decree, face down like influence: your own decree +1, someone else's -1 per point. The 1st point costs 1K, the 2nd 2K, the 3rd 3K; up to 3. The money goes to the king's treasury.","Деньги на указ, рубашкой вверх, как влияние: свой указ +1, чужой −1 за каждое очко. Первое очко стоит 1K, второе 2K, третье 3K; не больше 3. Деньги уходят в казну короля."
+The purse is full: up to %d.,The purse is full: up to %d.,Кошелёк полон: не больше %d.
+Money on the decree: +1 / -1 per point.,Money on the decree: +1 / -1 per point.,Деньги на указ: +1 / −1 за очко.
+Purse on the decree: %s,Purse on the decree: %s,Кошелёк на указе: %s
+Purse: full,Purse: full,Кошелёк: полон
+Purse +1: %dK,Purse +1: %dK,Кошелёк +1: %dK
+Only next to your houses.,Only next to your houses.,Только рядом с твоими домами.
+The city is pleased: the %s wins %d houses over.,The city is pleased: the %s wins %d houses over.,Город доволен: %s получает %d домов под своё влияние.
+Take houses,Take houses,Взять дома
+The city is pleased: choose %d more houses next to yours.,The city is pleased: choose %d more houses next to yours.,Город доволен: выбери ещё домов рядом со своими — %d.
+The king spares his wife: executed only at 6 blame.,The king spares his wife: executed only at 6 blame.,Король жалеет жену: её казнят только при 6 вины.
+"Old soldier: once per game the execution is called off, and your blame drops to 1 below the execution mark.","Old soldier: once per game the execution is called off, and your blame drops to 1 below the execution mark.","Старый солдат: один раз за игру казнь отменяется, и вины остаётся на 1 меньше, чем нужно для казни."
+The city is pleased: choose where your influence spreads.,The city is pleased: choose where your influence spreads.,"Город доволен: выбери, куда расползается твоё влияние."
+The city is pleased: click a house by your border - the area around it follows you.,The city is pleased: click a house by your border - the area around it follows you.,Город доволен: кликни дом у своей границы — округа перейдёт к тебе.
+%d houses follow you now.,%d houses follow you now.,Теперь за тобой ещё %d домов.
+The city scales are shared. Contentment at 0 or war at 20 - everyone loses.,The city scales are shared. Contentment at 0 or war at 20 - everyone loses.,Шкалы города общие для всех. Довольство на нуле или угроза войны на 20 — проиграют все.
+Personal card,Personal card,Личная карта
+Passive,Passive,Пассивка
+Starting building,Starting building,Здание на старте
+Difficulty,Difficulty,Сложность
+"This card works at once: play it whenever you like, it acts the moment it lands, not at the reveal.","This card works at once: play it whenever you like, it acts the moment it lands, not at the reveal.","Эта карта действует сразу: её можно сыграть в любой момент, и она срабатывает, как только ляжет на стол, а не при вскрытии."
+This card is no longer in your hand.,This card is no longer in your hand.,Этой карты уже нет в руке.
+Donation: the %s pays the %s %dK.,Donation: the %s pays the %s %dK.,Пожертвование: %s платит %s %dK.
+Arena: the %s put the biggest minus and gets 0.5 blame.,Arena: the %s put the biggest minus and gets 0.5 blame.,Арена: %s положил самый большой минус и получает 0.5 вины.
+Acts,Acts,Акты
+Crises,Crises,Кризисы
+Finale,Finale,Финал
+Last decree,Last decree,Последний указ
+Far from your houses: costs %dK (next to them %dK).,Far from your houses: costs %dK (next to them %dK).,Далеко от твоих домов: стоит %dK (рядом с ними %dK).
+(far from your houses),(far from your houses),(далеко от твоих домов)
+It is yours.,It is yours.,Это здание твоё.
+A home building is not for sale.,A home building is not for sale.,Родное здание не продаётся.
+Buying it out costs %dK.,Buying it out costs %dK.,Выкупить его стоит %dK.
+The %s buys the %s out from the %s for %dK.,The %s buys the %s out from the %s for %dK.,%s выкупает %s у %s за %dK.
+The %s absolves himself for %dK: blame -%s.,The %s absolves himself for %dK: blame -%s.,%s отпускает себе грех за %dK: вина −%s.
+"Confiscation: you take the %s's ""%s"".","Confiscation: you take the %s's ""%s"".",Конфискация: ты забираешь у %s карту «%s».
+"Confiscation: nobody put a minus card, nothing to take.","Confiscation: nobody put a minus card, nothing to take.","Конфискация: никто не положил карту-минус, забирать нечего."
+Settings,Settings,Настройки
+Volume,Volume,Громкость
+Language,Language,Язык
+Close,Close,Закрыть
+"Three days before the great feast. The king wants everything perfect, and every courtier wants the credit. You are the Treasurer.","Three days before the great feast. The king wants everything perfect, and every courtier wants the credit. You are the Treasurer.","За три дня до большого пира. Король хочет, чтобы всё было безупречно, а каждый придворный хочет, чтобы заслугу приписали ему. Ты — Казначей."
+"The feast begins. The king raises his cup... and drinks the poison. That is where the real game starts.
+
+Tutorial complete. Choose a courtier and play.
+
+Your goal: survive to the end and fulfil your courtier's secret goal.","The feast begins. The king raises his cup... and drinks the poison. That is where the real game starts.
+
+Tutorial complete. Choose a courtier and play.
+
+Your goal: survive to the end and fulfil your courtier's secret goal.","Пир начинается. Король поднимает кубок... и выпивает яд. Отсюда начинается настоящая игра.
+
+Обучение пройдено. Выбери придворного и играй.
+
+Твоя цель: дожить до конца и выполнить тайную цель своего придворного."
+Buy wine for the feast.,Buy wine for the feast.,Закупите вина к пиру.
+Bless the feast hall.,Bless the feast hall.,Освятите пиршественный зал.
+Count the silver for the feast.,Count the silver for the feast.,Пересчитайте серебро для пира.
+Lock the wine cellar.,Lock the wine cellar.,Заприте винный погреб.
+Seat the guests by rank.,Seat the guests by rank.,Рассадите гостей по чину.
+Pay the musicians and the cooks.,Pay the musicians and the cooks.,Заплатите музыкантам и поварам.
+Tutorial,Tutorial,Обучение
+To the menu,To the menu,В меню
+Your decree. Put cards and press Done.,Your decree. Put cards and press Done.,Твой указ. Положи карты и нажми «Готово».
+Someone else's decree: here your cards are a minus.,Someone else's decree: here your cards are a minus.,Чужой указ: здесь твои карты — минус.
+A failed decree = blame for its executor.,A failed decree = blame for its executor.,Провал указа — вина исполнителю.
+New card: your own.,New card: your own.,Новая карта: твоя личная.
+New card: from your Town hall.,New card: from your Town hall.,Новая карта: от твоей Ратуши.
+New cards.,New cards.,Новые карты.
+Coins work too: the Purse.,Coins work too: the Purse.,Деньги тоже работают: Кошелёк.
+Not yet.,Not yet.,Пока нельзя.
+And coins buy buildings.,And coins buy buildings.,А ещё на деньги покупают здания.
+Indulgence: pay to remove half a blame.,Indulgence: pay to remove half a blame.,Индульгенция: заплати и сними половину вины.
+Screen,Screen,Экран
+On,On,Вкл
+Off,Off,Выкл
+Auto,Auto,Авто
+Put Influence +2 on your decree.,Put Influence +2 on your decree.,Положи «Влияние +2» на свой указ.
+Press Done.,Press Done.,Нажми «Готово».
+Put Influence +2: for the Bishop it is a minus.,Put Influence +2: for the Bishop it is a minus.,Положи «Влияние +2»: для Епископа это минус.
+Put Kickback: +3K to you if the decree succeeds.,Put Kickback: +3K to you if the decree succeeds.,Положи «Откат»: при успехе указа тебе +3K.
+Now Influence +2.,Now Influence +2.,Теперь «Влияние +2».
+And Influence +1.,And Influence +1.,И «Влияние +1».
+Put Confiscation: you take the minus someone put here.,Put Confiscation: you take the minus someone put here.,"Положи «Конфискацию»: заберёшь минус, который сюда положили."
+Now Influence +3.,Now Influence +3.,Теперь «Влияние +3».
+Put Tag along: half the reward is yours if it succeeds.,Put Tag along: half the reward is yours if it succeeds.,Положи «Примазаться»: при успехе тебе половина награды.
+Put Rumour and click the Queen: you see her card.,Put Rumour and click the Queen: you see her card.,Положи «Слух» и нажми на Королеву: увидишь её карту.
+Hand out bread at the gates.,Hand out bread at the gates.,Раздайте хлеб у ворот.
+A decree for the city: success wins you houses.,A decree for the city: success wins you houses.,Указ для города: успех приносит тебе дома.
+Put Influence +2.,Put Influence +2.,Положи «Влияние +2».
+Press the Purse: one more point for 1K.,Press the Purse: one more point for 1K.,Нажми «Кошелёк»: ещё одно очко за 1K.
+Click a blinking building to buy it.,Click a blinking building to buy it.,"Нажми на мигающее здание, чтобы купить его."
+Press Take houses.,Press Take houses.,Нажми «Взять дома».
+Click a blinking house by your border.,Click a blinking house by your border.,Нажми на мигающий дом у своей границы.
+The city is pleased: these houses can follow you. Click one - the houses around it become yours.,The city is pleased: these houses can follow you. Click one - the houses around it become yours.,Город доволен: эти дома могут перейти к тебе. Нажми на один — дома вокруг него станут твоими.
+Your decree: make it succeed.,Your decree: make it succeed.,Твой указ: выполни его.
+Someone else's decree (%s): your Influence is a minus here.,Someone else's decree (%s): your Influence is a minus here.,Чужой указ (%s): тут твоё Влияние — минус.
+YOUR DECREE,YOUR DECREE,ТВОЙ УКАЗ
+SOMEONE ELSE'S DECREE,SOMEONE ELSE'S DECREE,ЧУЖОЙ УКАЗ
+Now click the courtier under the arrow.,Now click the courtier under the arrow.,Теперь нажми на придворного под стрелкой.
+Music,Music,Музыка
+"A failed decree brings blame to its executor: three blames mean execution.
+Everyone has a secret goal - survive to the end and fulfil it.","A failed decree brings blame to its executor: three blames mean execution.
+Everyone has a secret goal - survive to the end and fulfil it.","Провал указа — вина исполнителю: три вины — казнь.
+У каждого своя тайная цель — дожить до конца и выполнить её."

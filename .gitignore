@@ -1,0 +1,14 @@
+﻿# Godot
+.godot/
+export_credentials.cfg
+
+# сборки (раздаются через itch.io)
+build/
+
+# референсы и превью — не часть игры
+refs/
+
+# временное
+*.tmp
+*.bak_*
+__pycache__/
